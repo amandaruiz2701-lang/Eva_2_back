@@ -5,7 +5,7 @@ info:
 
 http:
   method: DELETE
-  url: "{{base_url}}/api/citas/20/"
+  url: "{{base_url}}/api/citas/17/"
   auth: inherit
 
 settings:
