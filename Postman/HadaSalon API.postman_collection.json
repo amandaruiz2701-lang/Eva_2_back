@@ -117,7 +117,7 @@
               "key": "imagen_despues",
               "type": "file",
               "src": [
-                "foto_prueba.png"
+                "/C:/Users/Franco Paredes/Pictures/Screenshots/Captura de pantalla 2026-10-21 163011.png"
               ]
             }
           ]
@@ -161,7 +161,7 @@
   "variable": [
     {
       "key": "base_url",
-      "value": ""
+      "value": "http://127.0.0.1:8000"
     }
   ]
 }
