@@ -1,0 +1,167 @@
+{
+  "info": {
+    "_postman_id": "c6dbc427-52a1-43e4-a002-354f064dae7e",
+    "name": "HadaSalon API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "59360568",
+    "_collection_link": "https://go.postman.co/collection/59360568-c6dbc427-52a1-43e4-a002-354f064dae7e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Listar citas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/citas/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "citas",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Detalle citas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/citas/18/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "citas",
+            "18",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear cita",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "servicio ",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "fecha_cita",
+              "value": "2026-12-20",
+              "type": "text"
+            },
+            {
+              "key": "estado",
+              "value": "Pendiente",
+              "type": "text"
+            },
+            {
+              "key": "observaciones",
+              "value": "prueba postman",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{base_url}}/api/citas/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "citas",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Actualizar cita",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "servicio",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "estado",
+              "value": "Confirmada",
+              "type": "text"
+            },
+            {
+              "key": "fecha_cita",
+              "value": "2026-12-20",
+              "type": "text"
+            },
+            {
+              "key": "imagen_despues",
+              "type": "file",
+              "src": [
+                "foto_prueba.png"
+              ]
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{base_url}}/api/citas/22/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "citas",
+            "22",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/citas/23/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "citas",
+            "23",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": ""
+    }
+  ]
+}
